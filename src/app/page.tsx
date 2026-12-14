@@ -3,8 +3,8 @@
 import { FormEvent, useState } from 'react';
 import { Menu, X, CheckCircle2, ArrowRight } from 'lucide-react';
 
-const HIGHLIGHTS = [{"title": "Academic Departments", "desc": "Accredited degree programs spanning computer science, electronics, civil engineering, and management studies.", "tag": "Academics"}, {"title": "Modern Campus Facilities", "desc": "Fully equipped technical laboratories, expansive digital libraries, and collaborative student innovation centers.", "tag": "Campus"}, {"title": "Industry Career Pathways", "desc": "Dedicated placement training, internship tie-ups, and active corporate recruitment partnerships.", "tag": "Placements"}];
-const TAKEAWAYS = ["Comprehensive overview of engineering, computing, and management departments", "Modern campus infrastructure equipped for collaborative learning and practical research", "Streamlined admissions inquiry channel with direct access to academic counseling"];
+const HIGHLIGHTS = [{"title": "Responsive Layout", "desc": "Adapts cleanly across mobile, tablet, and desktop viewports with zero horizontal overflow.", "tag": "Layout"}, {"title": "Clear Visual Hierarchy", "desc": "Balanced typography, spacing, and high-contrast surfaces keep key actions easy to scan.", "tag": "UI/UX"}, {"title": "Interactive Workflows", "desc": "Mobile navigation toggles, smooth anchor scrolling, and validated forms ready out of the box.", "tag": "Interactive"}];
+const TAKEAWAYS = ["Clean navigation with mobile drawer toggle and smooth section anchors", "Three-column highlight grid with subtle hover transitions and crisp spacing", "Client-validated contact form with instant confirmation feedback"];
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -30,7 +30,7 @@ export default function Home() {
       <header className="sticky top-0 z-50 backdrop-blur-md bg-slate-950/90 border-b border-slate-800">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <a href="#" className="text-lg font-bold tracking-tight text-white">
-            Siliguri Institute of Technology
+            Siliguri Institute Technology Department
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm text-slate-300">
             <a href="#about" className="hover:text-white transition-colors">About</a>
@@ -60,24 +60,24 @@ export default function Home() {
         <section className="py-20 sm:py-28 px-4 sm:px-6 border-b border-slate-900">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight mb-6">
-              Empowering Future Engineers and Leaders
+              Structured Interfaces Built for Clarity
             </h1>
             <p className="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed mb-10">
-              Discover premier technical education, advanced laboratories, and a vibrant campus community in North Bengal.
+              Responsive layouts, clear hierarchy, and interactive workflows designed for every screen size.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <a
                 href="#contact"
-                style={{ backgroundColor: '#D97706' }}
+                style={{ backgroundColor: '#F59E0B' }}
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-semibold text-slate-950 hover:opacity-90 transition-opacity"
               >
-                Explore Programs <ArrowRight className="w-4 h-4" />
+                Get Started <ArrowRight className="w-4 h-4" />
               </a>
               <a
                 href="#highlights"
                 className="inline-flex items-center px-6 py-3 rounded-lg font-semibold text-slate-100 border border-slate-700 hover:bg-slate-900 transition-colors"
               >
-                Campus Tour
+                Learn More
               </a>
             </div>
           </div>
@@ -97,7 +97,7 @@ export default function Home() {
                   className="rounded-2xl bg-slate-900/80 border border-slate-800 p-6 hover:border-slate-600 hover:-translate-y-1 transition-all duration-200"
                 >
                   <span
-                    style={{ color: '#D97706' }}
+                    style={{ color: '#F59E0B' }}
                     className="inline-block text-xs font-semibold uppercase tracking-wider mb-3"
                   >
                     {item.tag || 'Highlight'}
@@ -114,13 +114,13 @@ export default function Home() {
         <section id="about" className="py-20 px-4 sm:px-6 bg-slate-900/40 border-y border-slate-900">
           <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
             <div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">Academic Excellence and Innovation</h2>
-              <p className="text-slate-300 leading-relaxed">Siliguri Institute of Technology fosters holistic technical education through hands-on lab training, experienced faculty mentorship, and active student organizations.</p>
+              <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">How It Works</h2>
+              <p className="text-slate-300 leading-relaxed">Siliguri Institute Technology Department organizes information into focused sections so visitors can explore highlights and reach out without friction.</p>
             </div>
             <ul className="space-y-3">
               {TAKEAWAYS.map((point: string, i: number) => (
                 <li key={i} className="flex items-start gap-3 text-sm text-slate-200 bg-slate-900/90 border border-slate-800 rounded-xl p-4">
-                  <CheckCircle2 style={{ color: '#D97706' }} className="w-5 h-5 shrink-0 mt-0.5" />
+                  <CheckCircle2 style={{ color: '#F59E0B' }} className="w-5 h-5 shrink-0 mt-0.5" />
                   <span>{point}</span>
                 </li>
               ))}
@@ -131,8 +131,8 @@ export default function Home() {
         {/* 5. Contact / Inquiry Form */}
         <section id="contact" className="py-20 px-4 sm:px-6">
           <div className="max-w-2xl mx-auto rounded-2xl bg-slate-900/80 border border-slate-800 p-6 sm:p-8">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-2">Connect with Admissions</h2>
-            <p className="text-sm text-slate-400 mb-6">Submit your questions regarding degree options, eligibility, and the enrollment process.</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-2">Contact & Inquiry</h2>
+            <p className="text-sm text-slate-400 mb-6">Send a note with your name, email, and project details.</p>
             {submitted ? (
               <div className="rounded-xl bg-emerald-950/60 border border-emerald-700/60 p-6 text-emerald-200">
                 <p className="font-semibold mb-1">Inquiry received</p>
@@ -184,7 +184,7 @@ export default function Home() {
                 </div>
                 <button
                   type="submit"
-                  style={{ backgroundColor: '#D97706' }}
+                  style={{ backgroundColor: '#F59E0B' }}
                   className="w-full py-3 rounded-lg font-semibold text-slate-950 hover:opacity-90 transition-opacity"
                 >
                   Submit Inquiry
@@ -198,7 +198,7 @@ export default function Home() {
       {/* 6. Compact Footer */}
       <footer className="border-t border-slate-800 py-8 px-4 sm:px-6 text-sm text-slate-400">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>© 2026 Siliguri Institute of Technology. All rights reserved.</p>
+          <p>© 2026 Siliguri Institute Technology Department. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <a href="#about" className="hover:text-white transition-colors">About</a>
             <a href="#highlights" className="hover:text-white transition-colors">Highlights</a>
